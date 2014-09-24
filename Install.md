@@ -2,7 +2,7 @@
 
 The following is a sequence of `commands` and their explanations of how to install PAMHD. The commands should be copied and pasted into a terminal. It is assumed that each command succeeds, if not you should probably **not** continue with the rest of the commands and instead figure out why the command failed. You can request help by creating a new issue at <https://github.com/nasailja/pamhd/issues/new>.
 
-These instruction require that [git](http://git-scm.com) and [mercurial](http://mercurial.selenic.com) are installed. A C++11 compiler is also required such as GCC-4.7 or later.
+These instruction require that [git](http://git-scm.com) and [mercurial](http://mercurial.selenic.com) are installed. A C++11 compiler is also required such as GCC-4.7 or later. Also make sure that `$HOME/bin` is in your `PATH` environment variable and `$HOME/lib` is in your `LD_LIBRARY_PATH` environment variable (for example in bash do a `echo "export LD_LIBRARY_PATH=$HOME/lib:$LD_LIBRARY_PATH" >> $HOME/.bashrc`, similarly for PATH and then log out and log back in).
 
 # Installing prerequisites
 
@@ -20,12 +20,32 @@ git clone https://github.com/nasailja/gensimcell.git &&
 git clone https://github.com/louisdx/cxx-prettyprint.git
 ```
 
+Use the C++11 brach of dccrg:
+```bash
+cd dccrg &&
+git checkout -b remotes/origin/c++11
+```
+
+
 ## Prerequisites requiring compilation (work in progress)
 
-PAMHD (and DCCRG) require a few libraries that must be compiled. As the required libraries are the same for both PAMHD and DCCRG follow the instructions on the DCCRG wiki for installing the prerequisites. First download the packages as instructed at <https://gitorious.org/dccrg/pages/Install> then install the libraries into your home directory as instructed at <https://gitorious.org/dccrg/pages/Homedir> but use `$HOME/libraries` instead of `$HOME` as the prefix. If you're on a supercomputer it might be listed at the bottom of the Install page.
+Some versions of Open MPI are known not to work, check the README file in the root directory of PAMHD. If you don't have a supported version of MPI, install one into your home directory:
 
+### Open MPI
 
-# Compiling PAMHD
+```bash
+cd $HOME &&
+wget http://www.open-mpi.org/software/ompi/v1.8/downloads/openmpi-1.8.2.tar.bz2 &&
+tar xf openmpi-1.8.2.tar.bz2 &&
+cd openmpi-1.8.2 &&
+./configure --prefix=$HOME --enable-mpi-fortran=no &&
+make &&
+make install
+```
+
+PAMHD (and DCCRG) require a few libraries that must be compiled. As the required libraries are the same for both PAMHD and DCCRG follow the instructions on the DCCRG wiki for installing the prerequisites. First download the packages as instructed at <https://gitorious.org/dccrg/pages/Install> then install the libraries into your home directory as instructed at <https://gitorious.org/dccrg/pages/Homedir>. If you're on a supercomputer it might be listed at the bottom of the [Install](https://gitorious.org/dccrg/pages/Install) page.
+
+# Installing PAMHD
 
 Download PAMHD:
 ```bash
@@ -33,7 +53,7 @@ cd $HOME &&
 git clone https://github.com/nasailja/pamhd.git
 ```
 
-and compile PAMHD by running (GNU) make from the PAMHD root directory:
+and compile it running (GNU) make from the PAMHD root directory:
 ```bash
 cd pamhd &&
 make
