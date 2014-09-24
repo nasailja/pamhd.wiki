@@ -6,7 +6,7 @@ These instruction require that a 1.8 version of [git](http://git-scm.com) and [m
 
 # Installing prerequisites
 
-As all of the prerequisites are not available in package repositories these instructions install them all into your home directory. This also allows better control of the versions to download/install. If a package is available via the system's package manager you can edit paths to the install location of the package in the makefile.
+As all of the prerequisites are not available in package repositories these instructions install them all into your home directory. This also allows better control of the versions to download/install. If a package is available via the system's package manager you can edit paths to the install location of the package in the makefile (default is makefiles/homedir).
 
 ## Header-only prerequisites
 
