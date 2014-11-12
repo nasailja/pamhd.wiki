@@ -13,7 +13,7 @@ As all of the prerequisites are not available in package repositories these inst
 ```bash
 mkdir -p $HOME/libraries &&
 cd $HOME/libraries &&
-git clone -b c++11 --single-branch https://gitorious.org/dccrg/dccrg.git dccrg &&
+git clone https://github.com/fmihpc/dccrg.git &&
 git clone https://github.com/marcel-goldschen-ohm/EigenLab.git &&
 hg clone https://bitbucket.org/eigen/eigen &&
 git clone https://github.com/nasailja/gensimcell.git &&
@@ -36,7 +36,7 @@ make &&
 make install
 ```
 
-PAMHD (and DCCRG) require a few libraries that must be compiled. As the required libraries are the same for both PAMHD and DCCRG follow the instructions on the DCCRG wiki for installing the prerequisites. First download the packages as instructed at <https://gitorious.org/dccrg/pages/Install> then install the libraries into your home directory as instructed at <https://gitorious.org/dccrg/pages/Homedir>. If you're on a supercomputer instructions for it might be listed at the bottom of the [Install](https://gitorious.org/dccrg/pages/Install) page.
+PAMHD (and DCCRG) require a few libraries that must be compiled. As the required libraries are the same for both PAMHD and DCCRG follow the instructions on the DCCRG wiki for installing the prerequisites. First download the packages as instructed at <https://github.com/fmihpc/dccrg/wiki/Install> then install the libraries into your home directory as instructed at <https://github.com/fmihpc/dccrg/wiki/Homedir>. If you're on a supercomputer instructions for it might be listed at the bottom of the [Install](https://gitorious.org/dccrg/pages/Install) page.
 
 # Installing PAMHD
 
