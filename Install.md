@@ -17,7 +17,8 @@ git clone https://github.com/fmihpc/dccrg.git &&
 git clone https://github.com/marcel-goldschen-ohm/EigenLab.git &&
 hg clone https://bitbucket.org/eigen/eigen &&
 git clone https://github.com/nasailja/gensimcell.git &&
-git clone https://github.com/louisdx/cxx-prettyprint.git
+git clone https://github.com/louisdx/cxx-prettyprint.git &&
+git clone https://github.com/nasailja/phiprof.git
 ```
 
 ## Prerequisites requiring compilation (work in progress)
