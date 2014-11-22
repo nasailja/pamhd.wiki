@@ -36,6 +36,18 @@ cd openmpi-1.8.2 &&
 make &&
 make install
 ```
+### muparserx
+
+```bash
+wget "https://doc-0o-58-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/qveekumjog9i3maqhnj941iulv00heg3/1416664800000/10606444718388524723/*/0BzuB-ydOOoduNkU4STZxeWJLLTA?e=download" -O muparserx_v3_0_3.zip &&
+unzip muparserx_v3_0_3.zip &&
+cd muparserx_v3_0_3 &&
+make &&
+cp bin/libmuparserx.a $HOME/lib/ &&
+cp parser/*.h $HOME/include/ &&
+cd .. &&
+rm -rf muparserx_v3_0_3
+```
 
 PAMHD (and DCCRG) require a few libraries that must be compiled. As the required libraries are the same for both PAMHD and DCCRG follow the instructions on the DCCRG wiki for installing the prerequisites. First download the packages as instructed at <https://github.com/fmihpc/dccrg/wiki/Install> then install the libraries into your home directory as instructed at <https://github.com/fmihpc/dccrg/wiki/Homedir>. If you're on a supercomputer instructions for it might be listed at the bottom of the [Install](https://gitorious.org/dccrg/pages/Install) page.
 
