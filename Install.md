@@ -48,6 +48,18 @@ cp parser/*.h $HOME/include/ &&
 cd .. &&
 rm -rf muparserx_v3_0_3
 ```
+### cdf
+
+Install CDF library if you want to compile the mhd2cdf program for converting MHD results to CDF format.
+```
+wget http://cdaweb.gsfc.nasa.gov/pub/software/cdf/dist/cdf35_0_2/linux/cdf35_0-dist-cdf.tar.gz &&
+tar xf cdf35_0-dist-cdf.tar.gz &&
+cd cdf35_0-dist &&
+make OS=linux ENV=gnu all &&
+make INSTALLDIR=$HOME install &&
+cd .. &&
+rm -rf cdf35_0-dist
+```
 
 PAMHD (and DCCRG) require a few libraries that must be compiled. As the required libraries are the same for both PAMHD and DCCRG follow the instructions on the DCCRG wiki for installing the prerequisites. First download the packages as instructed at <https://github.com/fmihpc/dccrg/wiki/Install> then install the libraries into your home directory as instructed at <https://github.com/fmihpc/dccrg/wiki/Homedir>. If you're on a supercomputer instructions for it might be listed at the bottom of the [Install](https://gitorious.org/dccrg/pages/Install) page.
 
