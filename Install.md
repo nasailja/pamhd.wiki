@@ -6,10 +6,10 @@ These instruction require that [git](http://git-scm.com) and [mercurial](http://
 
 # Installing prerequisites
 
-As all of the prerequisites are not available in package repositories these instructions install them all into your home directory. This also allows better control of the versions to download/install. If a package is available via the system's package manager you can edit paths to the install location of the package in the makefile (default is makefiles/homedir).
+As all of the prerequisites are not available in package repositories these instructions install them all into your home directory. This also allows better control of the versions to download/install. If a package is available via the system's package manager you can edit paths to the install location of the package in the makefile (default is to use the paths in makefiles/homedir).
 
 ## Header-only prerequisites
-
+If you've downloaded these before you can use `git pull` or `hg update` in each directory respectively to update to newest version instead of downloading everything again.
 ```bash
 mkdir -p $HOME/libraries &&
 cd $HOME/libraries &&
