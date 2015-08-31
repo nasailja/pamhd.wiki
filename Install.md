@@ -27,14 +27,13 @@ git clone https://github.com/nasailja/background_B.git
 ### muparserx
 ```bash
 cd $HOME &&
-wget "https://doc-0o-58-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/qveekumjog9i3maqhnj941iulv00heg3/1416664800000/10606444718388524723/*/0BzuB-ydOOoduNkU4STZxeWJLLTA?e=download" -O muparserx_v3_0_3.zip &&
-unzip muparserx_v3_0_3.zip &&
-cd muparserx_v3_0_3 &&
-make &&
+git clone https://github.com/beltoforion/muparserx.git &&
+cd muparserx &&
+make CC=c++ CFLAGS='-O3 -std=c++11' &&
 cp bin/libmuparserx.a $HOME/lib/ &&
 cp parser/*.h $HOME/include/ &&
-cd .. &&
-rm -rf muparserx_v3_0_3
+make clean &&
+cd ..
 ```
 
 ### cubature
