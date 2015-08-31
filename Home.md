@@ -1,1 +1,1 @@
-Welcome to the pamhd wiki!
+Under construction but installation instructions are available at [[Install]]
