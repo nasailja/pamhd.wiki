@@ -49,6 +49,34 @@ cd .. &&
 rm -rf cubature-1.0.2
 ```
 
+### Zoltan
+```
+cd $HOME &&
+wget http://www.cs.sandia.gov/~kddevin/Zoltan_Distributions/zoltan_distrib_v3.8.tar.gz &&
+tar xf zoltan_distrib_v3.8.tar.gz 2> /dev/null &&
+mkdir zoltan-build &&
+cd zoltan-build &&
+../Zoltan_v3.8/configure --prefix=$HOME --enable-mpi --with-mpi-compilers --with-gnumake --with-id-type=ullong &&
+make &&
+make install &&
+cd .. &&
+rm -rf zoltan-build Zoltan_v3.8
+```
+
+### Boost
+```
+cd $HOME &&
+wget http://freefr.dl.sourceforge.net/project/boost/boost/1.57.0/boost_1_57_0.tar.bz2 &&
+tar xf boost_1_57_0.tar.bz2 &&
+cd boost_1_57_0 &&
+./bootstrap.sh &&
+echo "using mpi ;" >> ./tools/build/src/user-config.jam &&
+./b2 &&
+./b2 --prefix=$HOME install &&
+cd .. &&
+rm -rf boost_1_57_0
+```
+
 ### Open MPI
 Some versions of Open MPI are known not to work, check the README file in the root directory of PAMHD. If you don't have a supported version of MPI, install one into your home directory:
 
